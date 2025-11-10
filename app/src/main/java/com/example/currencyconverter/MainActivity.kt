@@ -1,4 +1,4 @@
-package com.example.currencyconverter // Thay đổi thành package của bạn
+package com.example.currencyconverter
 
 import android.os.Bundle
 import android.text.Editable
