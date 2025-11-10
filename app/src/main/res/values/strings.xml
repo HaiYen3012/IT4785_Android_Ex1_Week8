@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Currency Converter</string>
+    <string name="title_currency_converter">Chuyển Đổi Tiền Tệ</string>
+    <string name="label_convert_from">Chuyển đổi từ:</string>
+    <string name="label_convert_to">Chuyển đổi sang:</string>
+    <string name="hint_enter_amount">Nhập số tiền</string>
+    <string name="hint_result">Kết quả</string>
+</resources>
